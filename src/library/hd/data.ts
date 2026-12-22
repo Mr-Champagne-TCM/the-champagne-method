@@ -31,7 +31,7 @@ export const TYPETXT: Record<string, TypeText> = {
   "notworking": "This happens when they start things the mind chose, or say yes when the gut said no.\n\nIt shows up as frustration. The frustration isn’t a flaw. It’s a signal, pointing back to waiting for something to respond to."
  },
  "Manifesting Generator": {
-  "glance": "The Generator’s motor, with a faster, many-paths streak.",
+  "glance": "Steady energy for what you love, with a quick streak that likes many paths at once.",
   "summary": "Manifesting Generators have a colored-in Sacral and a motor connected to the Throat. They respond like Generators, then move fast, often doing many things at once. Skipping steps is natural for them. Letting people know what’s coming keeps the road clear. The feeling when it’s working is satisfaction, with a sense of peace.",
   "works": "The same steady [Sacral](#centers) energy as a Generator, wired to act quickly. Once the gut says yes, things can happen at speed.\n\nMany interests at once is normal, not a lack of focus.\n\nSkipping steps, then going back to fill them in, is part of how they learn.",
   "working": "This happens when they respond first, then move fast, and let the people affected know before changing course. Dropping what no longer fits, without guilt, is part of it.\n\nIt shows up as satisfaction, with a sense of peace.",
