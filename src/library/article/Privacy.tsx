@@ -136,6 +136,13 @@ export default function Privacy() {
         analytics at all" leaves the callout and the counts get a row in "what is
         kept". SHIP WITH the hd-site deploy that carries the counts -- not before.
         The date above is the day it goes live.
+
+        CHANGED DECEMBER 22, 2026 (Jeremy 12/02: "agree to add granularity to
+        tracking (and update privacy page)"; 12/22: "GO"): a third count, reaching the
+        prices. And the paid one on one from a reading made in person: what was paid is
+        kept on his phone with the reading, and hd-site's /call page keeps that a
+        booking link was sent. SHIP WITH that hd-site deploy; set the date above to the
+        day it goes live.
       */}
       <Callout>
         The birth details you type — date, time, place and time zone — are used to work out your
@@ -212,8 +219,8 @@ export default function Privacy() {
       />
 
       <Callout>
-        Human Design readings have no cookies and no trackers. Their front page keeps two plain daily
-        counts on its own server: a visit, and a click on Buy, each with one word for where the visit
+        Human Design readings have no cookies and no trackers. Their front page keeps three plain daily
+        counts on its own server: a visit, reaching the prices, and a click on Buy, each with one word for where the visit
         came from (like &ldquo;instagram&rdquo; or &ldquo;google&rdquo;). Nothing about you goes with
         them &mdash; no address, no device, no cookie &mdash; and no other company sees them. They are
         kept for 90 days. These library pages count
@@ -244,7 +251,7 @@ export default function Privacy() {
             'As long as the chart is kept. It does one thing only: add a birth time to that chart, once',
           ],
           ['The scrambled IP hash', 'One week'],
-          ['The front page’s two daily counts: a visit, a click on Buy, and one word for where the visit came from', 'Ninety days'],
+          ['The front page’s three daily counts: a visit, reaching the prices, a click on Buy, and one word for where the visit came from', 'Ninety days'],
           ['A record of a technical failure, so it can be fixed', 'Fourteen days'],
         ]}
       />
@@ -421,6 +428,14 @@ export default function Privacy() {
           [
             '<strong>Your name, your birth date, time and place, and the phone number or email you give</strong>',
             'In the readings app on Jeremy&rsquo;s phone, so your reading can be sent again, until you ask for them to be removed. A backup copy is kept on his computer when the app is updated',
+          ],
+          [
+            '<strong>What you paid, how, and when</strong>, and whether you have picked a time if you paid for thirty minutes with Jeremy',
+            'In the same app, with your reading, and removed with it',
+          ],
+          [
+            '<strong>If you pay for thirty minutes with Jeremy from the code in your PDF</strong>',
+            'Stripe takes the payment, as it does here. Your email from that payment is used to send you the link to his calendar. What stays on this side is a scrambled number for the payment, when it was made and when the link was sent &mdash; never your name or your email &mdash; for ninety days. The time you pick is on his calendar',
           ],
           [
             '<strong>Your reading&rsquo;s PDF</strong>, behind a private link and a short code',

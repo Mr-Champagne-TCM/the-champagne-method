@@ -53,8 +53,8 @@ test("NO 'SHOP' WHERE A READER LOOKS: the Human Design pages", () => {
     const words = prose(src).replace(/\bSHOP\b/g, "");
     assert.doesNotMatch(words, /\bthe shop\b|\bshop's\b|\bshop’s\b/i, name);
   }
-  // 11/16: the front page's two daily counts (hd-site counts.mjs) replaced "no analytics at all".
-  assert.match(prose(privacy), /Human Design readings have no cookies and no trackers\. Their front page keeps two plain daily\s+counts on its own server/);
+  // 11/16, a third since 12/22: the front page's daily counts (hd-site counts.mjs) replaced "no analytics at all".
+  assert.match(prose(privacy), /Human Design readings have no cookies and no trackers\. Their front page keeps three plain daily\s+counts on its own server: a visit, reaching the prices, and a click on Buy/);
   assert.doesNotMatch(prose(privacy), /no analytics at all/);
 });
 
